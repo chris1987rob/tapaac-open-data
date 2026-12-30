@@ -2,7 +2,7 @@
 
 Open, hand-checked Augmentative and Alternative Communication (AAC) datasets maintained by **LMNOP LABS LLC** ([tapaac.com](https://tapaac.com/)).
 
-Both datasets are released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) so researchers, speech-language pathologists, school districts, journalists, parent advocates, and assistive-technology teams can analyze, reuse, and cite them freely.
+All three datasets are released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) so researchers, speech-language pathologists, school districts, journalists, parent advocates, and assistive-technology teams can analyze, reuse, and cite them freely.
 
 ---
 
@@ -25,6 +25,16 @@ Both datasets are released under [Creative Commons Attribution 4.0 International
   - [AAC and the IEP (US Plain-Language Guide)](https://tapaac.com/aac-guides/aac-and-the-iep.html)
 - **Coverage:** All **51 US jurisdictions** (50 states + District of Columbia).
 - **Fields included:** State team terminology (e.g., IEP team, ARD committee, PPT, CSE), initial special education evaluation timeline & regulatory source, K–12 ELA and alternate achievement standards, statewide Assistive Technology Act loan program, Parent Training and Information (PTI) center, Procedural Safeguards / parent rights notice URL, Grade 3 speaking & listening anchor standard, and an aligned sample AAC IEP goal.
+
+### 3. CMS Medicare Speech-Generating Device (SGD) Supplier Costs 2023–2024 (`datasets/medicare-sgd-costs-2023-2024.csv` & `.json`)
+- **Canonical guides & interactive tables:**
+  - [What Is a Speech-Generating Device? (Medicare Costs Table)](https://tapaac.com/aac-guides/what-is-a-speech-generating-device.html#medicare-costs)
+  - [Affordable AAC Device Alternatives (Medicare Suppliers)](https://tapaac.com/aac-apps/affordable-aac-device-alternatives.html#medicare-suppliers)
+- **Coverage:** **60 rows** across **2023 and 2024** covering **19 Medicare DMEPOS suppliers** and HCPCS codes **`E2508`**, **`E2510`**, **`E2512`**, and **`E2599`**.
+- **Headline findings (CMS DMEPOS public data):**
+  - **2023 `E2510` purchases:** 11 suppliers, **3,006 claims**, average Medicare allowed amount **$4,989.63–$9,001.71** per device.
+  - **2024 `E2510` purchases:** 11 suppliers, **3,012 claims**, average Medicare allowed amount **$4,955.48–$9,234.92** per device.
+  - Includes submitted charges, Medicare allowed amounts, average Medicare payments, beneficiary counts, claim counts, and rental vs. purchase flags.
 
 ---
 
@@ -71,6 +81,19 @@ Both datasets are released under [Creative Commons Attribution 4.0 International
 | `safeguards_name` / `safeguards_url` | string / URL | State Procedural Safeguards / Parent Rights notice |
 | `sl_code` / `sl_text` / `sl_url` | string / URL | Grade 3 speaking & listening anchor standard and source |
 | `sample_goal` | string | Sample measurable AAC IEP goal aligned to that standard |
+
+### `medicare-sgd-costs-2023-2024.csv` / `.json`
+
+| Column / Key | Type | Description |
+| --- | --- | --- |
+| `year` | integer | CMS DMEPOS reporting year (`2023` or `2024`) |
+| `hcpcs_code` / `hcpcs_description` | string | HCPCS code (`E2508`, `E2510`, `E2512`, `E2599`) and description |
+| `supplier_name` / `city` / `state` | string | Medicare DMEPOS supplier name and location |
+| `rental` | enum | `Y` (rental) or `N` (purchase) |
+| `beneficiaries` / `claims` / `services` | integer | Beneficiary count (blank if CMS suppressed <11), claim count, and service count |
+| `avg_submitted_charge_usd` | number | Average supplier submitted charge (USD) |
+| `avg_medicare_allowed_usd` | number | Average Medicare allowed amount (USD) |
+| `avg_medicare_payment_usd` | number | Average Medicare payment (USD) |
 
 ---
 

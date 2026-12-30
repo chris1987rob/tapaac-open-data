@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Tap AAC Open Data: US AAC App Pricing Census (2026), 51-Jurisdiction AAC IEP Reference, and CMS Medicare SGD Supplier Costs (2023-2024)"
+message: "If you use these open AAC datasets in research, clinical guides, school-district materials, or reporting, please cite them using the metadata below."
+type: dataset
+authors:
+  - family-names: Robbins
+    given-names: Chris
+    affiliation: LMNOP LABS LLC
+    email: support@lmnoplabs.fun
+repository-code: "https://github.com/chris1987rob/tapaac-open-data"
+url: "https://tapaac.com/aac-app-prices/"
+abstract: >-
+  Three open, hand-checked Augmentative and Alternative Communication (AAC)
+  datasets maintained by LMNOP LABS LLC (tapaac.com) under CC BY 4.0:
+  (1) a 43-app US App Store and Google Play AAC pricing census (December 2026),
+  (2) a 51-jurisdiction US state AAC and IEP regulatory/agency reference dataset,
+  and (3) a 60-row 2023-2024 CMS Medicare DMEPOS speech-generating device (SGD)
+  supplier payment table covering HCPCS E2508, E2510, E2512, and E2599.
+keywords:
+  - AAC
+  - augmentative and alternative communication
+  - speech generating device
+  - IEP
+  - special education
+  - Medicare DMEPOS
+  - assistive technology
+  - speech-language pathology
+license: CC-BY-4.0
+version: "2026.12.30"
+date-released: "2026-12-30"
